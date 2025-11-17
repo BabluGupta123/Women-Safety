@@ -61,3 +61,4 @@ urlpatterns = [
     path("check_username", views.check_username, name="check_username"),
     path("check_email", views.check_email, name="check_email"),
 ]
+
